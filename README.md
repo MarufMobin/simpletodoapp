@@ -2,10 +2,11 @@
 
 Single TODO Application 
 
-![splash_screen-1.png](../../Pictures/todoapp/splash_screen-1.png)
-![onBoard_first-2.png](../../Pictures/todoapp/onBoard_first-2.png)
-![on-board-second.png](../../Pictures/todoapp/on-board-second.png)
-![on-board-third-3.png](../../Pictures/todoapp/on-board-third-3.png)
-![on-board-fourth.png](../../Pictures/todoapp/on-board-fourth.png)
-![initial-look.png](../../Pictures/todoapp/initial-look.png)
-![some-task.png](../../Pictures/todoapp/some-task.png)
+
+![splash_screen.png](assets/images/splash_screen.png)
+![on-board-screen-one.png](assets/images/on-board-screen-one.png)
+![on-board-two.png](assets/images/on-board-two.png)
+![on-board-three.png](assets/images/on-board-three.png)
+![on-board-fourth.png](assets/images/on-board-fourth.png)
+![initial-look.png](assets/images/initial-look.png)
+![some-task.png](assets/images/some-task.png)
