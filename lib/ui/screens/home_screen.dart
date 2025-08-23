@@ -34,7 +34,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text('TODO Application', style: TextStyle(color: Colors.white)),
-        backgroundColor: Colors.green,
+        backgroundColor: Colors.blue[900],
         centerTitle: true,
       ),
       body: Padding(
@@ -50,11 +50,26 @@ class _HomeScreenState extends State<HomeScreen> {
                     decoration: InputDecoration(
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.all(Radius.zero),
+                        borderSide: BorderSide(color: Colors.blue.shade900),
                       ),
                     ),
                   ),
                 ),
-                ElevatedButton(onPressed: _addTask, child: Text('Add')),
+                SizedBox(
+                  child: ElevatedButton(
+                    onPressed: _addTask,
+                    child: Text('Add'),
+                    style: ElevatedButton.styleFrom(
+                      foregroundColor: Colors.white,
+                      backgroundColor: Colors.blue[900],
+                      side: BorderSide(width: double.maxFinite),
+                      shape: BeveledRectangleBorder(
+                        side: BorderSide(width: 0, style: BorderStyle.solid),
+                      ),
+                    ),
+                  ),
+                  height: 55,
+                ),
               ],
             ),
             SizedBox(height: 16),
@@ -63,12 +78,23 @@ class _HomeScreenState extends State<HomeScreen> {
                 itemCount: _tasks.length,
                 itemBuilder: (context, index) {
                   return Card(
+                    color: Colors.blue[900],
                     child: ListTile(
-                      leading: Text((index + 1).toString()),
-                      title: Text(_tasks[index]),
+                      leading: Text(
+                        (index + 1).toString(),
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 18,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      title: Text(
+                        _tasks[index],
+                        style: TextStyle(color: Colors.white, fontSize: 18),
+                      ),
                       trailing: IconButton(
                         onPressed: () => _deleteTask(index),
-                        icon: Icon(Icons.delete),
+                        icon: Icon(Icons.delete, color: Colors.white),
                       ),
                     ),
                   );

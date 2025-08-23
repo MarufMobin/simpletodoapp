@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:simpletodoapp/ui/screens/home_screen.dart';
 import 'package:simpletodoapp/ui/screens/onborard_screen.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
@@ -21,7 +22,7 @@ class _OnBoardingFlowState extends State<OnBoardingFlow> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.blue[900],
+      // backgroundColor: Colors.blue[900],
       body: Stack(
         children: [
           // This is the PageView for the main content
@@ -40,23 +41,24 @@ class _OnBoardingFlowState extends State<OnBoardingFlow> {
                     'Plan your tasks to do that way you will stay organized and you wont Skip any',
               ),
               OnBoardScreen(
-                imagePath: 'assets/images/notepad.svg',
-                title: 'Plan your tasks to do',
+                imagePath: 'assets/images/calendar.svg',
+                title: 'Manage your Date to do',
                 description:
-                    'Plan your tasks to do that way you will stay organized and you wont Skip any',
+                'Make a full schedule for the whole week and stay organized and productive all days',
               ),
               OnBoardScreen(
-                imagePath: 'assets/images/notepad.svg',
-                title: 'Plan your tasks to do',
+                imagePath: 'assets/images/team-management.svg',
+                title: 'Create your Team to do',
                 description:
-                    'Plan your tasks to do that way you will stay organized and you wont Skip any',
+                'create a team task, invite people and manage your work together',
               ),
               OnBoardScreen(
-                imagePath: 'assets/images/notepad.svg',
-                title: 'Plan your tasks to do',
+                imagePath: 'assets/images/shield-protected.svg',
+                title: 'As a Shield Create your tasks',
                 description:
-                    'Plan your tasks to do that way you will stay organized and you wont Skip any',
+                    'You informations are secure with us',
               ),
+
             ],
           ),
 
@@ -76,7 +78,7 @@ class _OnBoardingFlowState extends State<OnBoardingFlow> {
                           onPressed: () => _pageController.jumpToPage(3),
                           child: const Text(
                             'Skip',
-                            style: TextStyle(color: Colors.black),
+                            style: TextStyle(color: Colors.white),
                           ),
                         ),
                   // page Indicator
@@ -91,8 +93,12 @@ class _OnBoardingFlowState extends State<OnBoardingFlow> {
                   // Last / Done Page
                   isLastPage
                       ? ElevatedButton(
-                          onPressed: () {},
-                          child: const Text('DONE'),
+                          onPressed: () {
+                            Navigator.pushReplacement(context, MaterialPageRoute(
+                                builder: (context) => const HomeScreen(),
+                            ),);
+                          },
+                          child: const Text('DONE', style: TextStyle(color: Colors.black),),
                         )
                       : IconButton(
                           onPressed: () => _pageController.nextPage(
